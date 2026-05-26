@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="menu.css">
+    <script>
+        function bukaHalaman(nama) {
+            window.parent.location.hash = nama
+        }
+    </script>
+</head>
+
+<body>
+    <div class="menu-body">
+        <nav class="menu">
+            <ul>
+                <li class="beranda"><a href="#" onclick="bukaHalaman('')">BERANDA</a></li>
+                <li><a href="#" onclick="bukaHalaman('sejarah')">SEJARAH</a></li>
+                <li><a href="#" onclick="bukaHalaman('peta')">PETA</a></li>
+                <li><a href="#" onclick="bukaHalaman('visi')">VISI & MISI</a></li>
+                <li><a href="#" onclick="bukaHalaman('program')">PROGRAM</a></li>
+                <li><a href="#" onclick="bukaHalaman('struktur')">STRUKTUR</a></li>
+                <li><a href="#" onclick="bukaHalaman('desa')">DESA</a></li>
+                <li><a href="#" onclick="bukaHalaman('sekolah')">SEKOLAH</a></li>
+                <li><a href="#" onclick="bukaHalaman('ekonomi')">EKONOMI</a></li>
+                <li><a href="#" onclick="bukaHalaman('industri')">INDUSTRI</a></li>
+                <li><a href="#" onclick="bukaHalaman('wisata')">WISATA</a></li>
+                <li><a href="#" onclick="bukaHalaman('ktp')">PENDAFTARAN</a></li>
+
+            </ul>
+        </nav>
+    </div>
+
+</body>
+
+</html>

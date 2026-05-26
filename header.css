@@ -1,0 +1,61 @@
+.header{
+    background-position:center;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px;
+    color:white;
+}
+body{
+    background:url('img/background.jpg');
+    background-position:center;
+    background-color: rgba(0, 0, 0, 0.532) ;
+    background-blend-mode: darken; 
+}
+ 
+.judul{
+    text-align: center;
+    margin-left: 150px;
+    font-family:arial;
+    color: whitesmoke;
+    
+}
+.judul h1{
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.judul h2{
+    margin: 5px;
+    color: yellow;
+}
+.judul p{
+    font-style: italic;
+}
+.camat{
+    display: flex;
+
+}
+.camat img{
+    width: 100px;
+    border-radius: 10px;
+}
+.logo{
+    width: 100px;
+}
+.camat p{
+    color:white;
+    text-align: center;
+    margin: 0px;
+}
+.nama{
+    background:#1e3a5f;
+    padding: 10px;
+    margin: 20px 10px 50px 0px;
+    display: block;
+    border-radius: 10px;
+    
+}
+.nama p{
+    text-align: right;
+}

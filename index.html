@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profil Kecamatan Ciasem</title>
+     <script>
+        const link=window.location.hash.substring(1)
+        switch(link){
+            case "sejarah":
+                namafile = link+'.html'
+                break;
+            case "desa":
+                namafile = link+'.html'
+                break;
+            case "peta":
+                namafile = link+'.html'
+                break;
+            case "visi":
+                namafile = link+'.html'
+                break;
+            case "ekonomi":
+                namafile = link+'.html'
+                break;
+            case "struktur":
+                namafile = link+'.html'
+                break;
+            case "program":
+                namafile = link+'.html'
+                break;
+            case "wisata":
+                namafile = link+'.html'
+                break;
+            case "industri":
+                namafile = link+'.html'
+                break;
+            case "ktp":
+                namafile = link+'.html'
+                break;
+            case "sekolah":
+                namafile = link+'.html'
+                break;
+            default:
+                namafile ='home.html'
+                break;
+        }
+        setTimeout(function(){
+            if (window.frames['content']) {
+                window.frames['content'].location.href=namafile
+            }
+        })
+    </script>
+</head>
+
+<frameset rows="25%,75%" border="1">
+    <frame src="header.html" noresize scrolling="no">
+        <frameset cols="22%,78%">
+            <frame src="menu.html" noresize>
+            <frame src="home.html" name="content">
+        </frameset>
+</frameset>
+</html>

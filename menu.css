@@ -1,0 +1,33 @@
+body{
+    background:#1e3a5f;
+}
+.menu{
+    list-style:none;
+    padding:0;
+}
+
+.menu li{
+    margin:15px 0;
+}
+
+.menu a{
+    text-decoration:none;
+    font-size:20px;
+    color:#ececec;
+    font-weight:bold;
+}
+.menu a:hover{
+    color: yellow;
+}
+.beranda{
+    background-color: #adaf1d;
+}
+.menu ul li.aktif{
+    background-color: orange;
+}
+.beranda a:hover{
+    color: #1e3a5f;
+}
+.menu ul li.aktif a{
+    color: white;
+}

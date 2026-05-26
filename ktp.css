@@ -1,0 +1,54 @@
+.content-body{
+    background:#f4f4f4;
+    font-family:Arial;
+    margin:0;
+    padding:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+.card h2{
+    color:#1e3a5f;
+    border-left:6px solid gold;
+    padding-left:10px;
+    margin-bottom:15px;
+}
+form{
+    display:flex;
+    flex-direction:column;
+}
+form label{
+    margin-top:15px;
+    font-weight:bold;
+    color:#1e3a5f;
+}
+form input,
+form textarea,
+form select{
+    margin-top:8px;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+form button{
+    margin-top:20px;
+    padding:14px;
+    background:#1e3a5f;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:gold;
+    color:black;
+}

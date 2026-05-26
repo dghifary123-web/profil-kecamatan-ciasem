@@ -1,0 +1,117 @@
+/* BERANDA */
+
+.beranda-body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:url('img/background.jpg');
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.6);
+    height:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px;
+    color:white;
+}
+
+/* LOGO */
+
+.logo img{
+    width:120px;
+}
+
+/* HERO TEXT */
+
+.hero-text{
+    width:50%;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.hero-text h2{
+    color:gold;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 30px;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* CAMAT */
+
+.camat{
+    text-align:center;
+}
+
+.camat img{
+    width:220px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.5);
+}
+
+.nama-camat{
+    margin-top:15px;
+}
+
+/* CARD */
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    color:#1e3a5f;
+    border-left:6px solid gold;
+    padding-left:10px;
+    margin-bottom:15px;
+}
+
+.card p{
+    text-align:justify;
+    line-height:1.8;
+}
